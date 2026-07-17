@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyInstaller build output (release binaries are published as GitHub Releases, not committed)
+build/
+dist/
+
+# macOS / filesystem junk
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
